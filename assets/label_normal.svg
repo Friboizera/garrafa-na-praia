@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="128" viewBox="0 0 768 128">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop stop-color="#0c8e98"/><stop offset=".52" stop-color="#18a6a0"/><stop offset="1" stop-color="#087881"/></linearGradient>
+  </defs>
+  <rect width="768" height="128" rx="18" fill="url(#g)"/>
+  <path d="M0 88 Q90 60 180 88 T360 88 T540 88 T768 88 V128 H0Z" fill="#ffd05f"/>
+  <circle cx="72" cy="34" r="13" fill="none" stroke="#d9ffff" stroke-width="5" opacity=".9"/>
+  <circle cx="112" cy="55" r="7" fill="none" stroke="#d9ffff" stroke-width="4" opacity=".8"/>
+  <text x="384" y="64" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="43" font-weight="800" letter-spacing="7" fill="#fff8df">BRISA</text>
+  <text x="384" y="112" text-anchor="middle" font-family="Trebuchet MS, sans-serif" font-size="21" font-weight="700" letter-spacing="5" fill="#075b68">ÁGUA NATURAL</text>
+</svg>
